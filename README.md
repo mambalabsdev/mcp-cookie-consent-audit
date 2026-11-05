@@ -4,7 +4,7 @@
 
 <a href="https://mcprush.com/to/cookie-consent-audit-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/cookie-consent-audit-mcp/card.svg" alt="Cookie Consent Audit MCP server" /></a>
 
-An MCP server for the Mamba Labs Cookie Consent Audit actor on Apify. Send a domain or a list of domains. Each one is loaded from an EU address in fresh browser sessions, and you get back one row of consent signals per domain: the consent platform, reject on the first layer, trackers and tracking cookies before consent and after a reject, and the Global Privacy Control response.
+An MCP server for the Mamba Labs [GDPR Cookie Banner and Consent Checker](https://apify.com/mambalabs/cookie-consent-audit) actor on Apify. Send a domain or a list of domains. Each one is loaded from an EU address in fresh browser sessions, and you get back one row of consent signals per domain: the consent platform, reject on the first layer, trackers and tracking cookies before consent and after a reject, and the Global Privacy Control response.
 
 ## What's Inside
 
