@@ -81,6 +81,7 @@ Every buyer facing input of the actor, unchanged. Omitted inputs take the actor'
 | `domains` | array | no | More domains or URLs to audit in the same run. Duplicates are skipped. Up to 500 per run. |
 | `proxy_country` | string | no | The EU country the browser connects from: DE, FR, NL, IE, IT, ES, SE, PL, AT, BE, DK, FI, or none. Default DE. none is not an EU vantage point. |
 | `check_gpc` | string | no | Also run the Global Privacy Control session and read /.well-known/gpc.json. Default true. |
+| `review_priority` | string | no | true adds review_priority (high, medium, or low) and review_priority_reasons to every audited row. Default false. |
 | `max_charge_usd` | string | no | Optional. Stop the run before the audit charges would pass this amount. |
 | `skip_cache` | string | no | A domain audited in the last 24 hours with the same settings comes back from cache at no charge. true audits it again. Default false. |
 

@@ -224,6 +224,9 @@ server.registerTool(
       check_gpc: z.enum(["true", "false"])
         .optional()
         .describe("Load the site once more with the Global Privacy Control signal on and compare trackers with the plain visit; also reads /.well-known/gpc.json. Default true."),
+      review_priority: z.enum(["true", "false"])
+        .optional()
+        .describe("true adds review_priority (high, medium, or low) and review_priority_reasons to every audited row, read from the signals the row carries. A triage label, not a legal finding. Default false."),
       max_charge_usd: z.string()
         .optional()
         .describe("Optional. Stop the run before the audit charges would pass this amount."),
