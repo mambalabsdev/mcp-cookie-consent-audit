@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs [GDPR Cookie Banner and Consent Checker](https://apify.com/mambalabs/cookie-consent-audit) actor on Apify. Send a domain or a list of domains. Each one is loaded from an EU address in fresh browser sessions, and you get back one row of consent signals per domain: the consent platform, reject on the first layer, trackers and tracking cookies before consent and after a reject, and the Global Privacy Control response.
 
+![GDPR Cookie Banner and Consent Checker output sample](docs/screenshots/cookie-consent-audit.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
